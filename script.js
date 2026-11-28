@@ -1,0 +1,1 @@
+let total=0;function demoLogin(){alert("La connexion Steam sera ajoutée dans la prochaine étape. Ceci est une maquette.");}function claim(btn,n){if(btn.disabled)return;total+=n;document.getElementById("coins").textContent=total;btn.disabled=true;btn.textContent="Récompense simulée ✓";alert("+"+n+" coins (simulation uniquement). Ces coins ne sont pas enregistrés.");}

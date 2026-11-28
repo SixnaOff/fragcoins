@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FragCoins — Joue. Gagne. Récompense.</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="#"><span class="logo">F</span> FRAG<span>COINS</span></a><nav><a href="#missions">Missions</a><a href="#classement">Classement</a><a href="#recompenses">Récompenses</a></nav><button class="steam" onclick="demoLogin()">Connexion Steam</button></header>
+<main><section class="hero"><div class="tag">● PLATEFORME COMMUNAUTAIRE CS2</div><h1>Joue. Gagne.<br><span>Récompense.</span></h1><p>Accomplis des missions, progresse et accumule des FragCoins.</p><div class="actions"><a class="primary" href="#missions">Voir les missions ↗</a><button class="secondary" onclick="demoLogin()">Connexion Steam</button></div><div class="stats"><div><b>3</b><small>Missions disponibles</small></div><div><b>300</b><small>Coins à gagner</small></div><div><b>CS2</b><small>Communauté</small></div></div></section>
+<section class="balance"><div><small>TON SOLDE (APERÇU)</small><h2>🪙 <span id="coins">0</span> coins</h2><p>Connecte-toi pour suivre ton solde.</p></div><div class="badge">FRAGCOINS <strong>FC</strong></div></section>
+<section id="missions"><div class="section-title"><div><small>À FAIRE</small><h2>Missions</h2></div><span class="pill">3 missions</span></div><div class="cards">
+<article class="mission"><div class="mission-icon">🎮</div><span class="pill">DÉBUTANT</span><h3>Premier match</h3><p>Joue ton premier match CS2.</p><div class="reward">🪙 50 coins</div><button onclick="claim(this,50)">Valider (démo)</button></article>
+<article class="mission"><div class="mission-icon">🏆</div><span class="pill">OBJECTIF</span><h3>Première victoire</h3><p>Remporte un match.</p><div class="reward">🪙 100 coins</div><button onclick="claim(this,100)">Valider (démo)</button></article>
+<article class="mission"><div class="mission-icon">🔥</div><span class="pill">ACTIVITÉ</span><h3>Joueur actif</h3><p>Joue 3 matchs.</p><div class="reward">🪙 150 coins</div><button onclick="claim(this,150)">Valider (démo)</button></article>
+</div></section>
+<section id="classement" class="lower"><div><small>COMMUNAUTÉ</small><h2>Classement</h2><p>Le classement des joueurs apparaîtra une fois les comptes activés.</p></div><div class="rank">🥇 <span>En attente des joueurs</span></div></section>
+<section id="recompenses" class="lower"><div><small>BOUTIQUE</small><h2>Récompenses</h2><p>Les récompenses seront ajoutées après la mise en place du système de comptes et de validation.</p></div><div class="rank">🎁 <span>Bientôt disponible</span></div></section>
+</main><footer>FragCoins © 2026 · Prototype — les coins affichés sont uniquement une démonstration.</footer><script src="script.js"></script></body></html>
